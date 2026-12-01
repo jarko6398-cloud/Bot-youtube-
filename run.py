@@ -3,7 +3,7 @@ import random
 import time
 from playwright.sync_api import sync_playwright
 
-DEFAULT_URL = "https://www.youtube.com/watch?v=SEM_DAJ_SVOJE_VIDEO"
+DEFAULT_URL = "https://www.youtube.com/watch?v=https://youtu.be/KIvBRmmfLRM?is=wbLWSFzHWD1ZOjIL
 DEFAULT_BOTS = 5
 DEFAULT_REPEATS = 2
 DEFAULT_WATCH_SEC = 10
