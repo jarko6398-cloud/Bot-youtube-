@@ -3,7 +3,7 @@ import random
 import time
 from playwright.sync_api import sync_playwright
 
-DEFAULT_URL = "https://www.youtube.com/watch?v=SEM_DAJ_SVOJE_VIDEO"
+DEFAULT_URL = "https://youtu.be/KIvBRmmfLRM?is=x2aL_6clfLJ624TE
 
 PROFILES = [
     ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36", "sk-SK", "Europe/Bratislava", {"width": 1366, "height": 768}),
