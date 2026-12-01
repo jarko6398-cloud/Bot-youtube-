@@ -3,7 +3,7 @@ import random
 import time
 from playwright.sync_api import sync_playwright
 
-DEFAULT_URL = "https://www.youtube.com/watch?v=https://youtu.be/KIvBRmmfLRM?is=KMHIINjlCUkoUyKO
+DEFAULT_URL = "https://youtu.be/KIvBRmmfLRM?is=KMHIINjlCUkoUyKO"
 DEFAULT_BOTS = 5
 DEFAULT_REPEATS = 2
 DEFAULT_WATCH_SEC = 10
@@ -161,3 +161,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+                
