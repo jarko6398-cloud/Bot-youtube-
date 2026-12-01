@@ -8,7 +8,7 @@ on:
       video_url:
         description: 'URL videa'
         required: true
-        default: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ'
+        default: https://youtu.be/KIvBRmmfLRM?is=oJCClQyawyln3SN_
       bots:
         description: 'Koľko rôznych botov (1-5)'
         required: true
